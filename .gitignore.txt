@@ -1,0 +1,19 @@
+# --- Caché y bytecode de Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Puntos de control de Jupyter / Google Colab ---
+.ipynb_checkpoints/
+
+# --- Configuraciones locales del editor y del sistema ---
+.vscode/
+.DS_Store
+*.log
